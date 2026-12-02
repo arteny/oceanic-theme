@@ -10,8 +10,21 @@ To build the VSIX, use Visual Studio with the Visual Studio SDK/Extensibility to
 
 ## User Types and related code colors
 
-Among the **User Types** classification, only the color for **Classes** (`#B5DF9F`) is explicitly set in the theme; the other User Types (interfaces, structs, enums, delegates, type parameters) use the Visual Studio default colors. Neighboring C# classification colors: Identifier / property name / enum member name — `#A2C2FB`, method name — `#CC9966`.
+Among the **User Types** elements, the theme file explicitly sets only the color for Classes. The other types are not overridden and use the Visual Studio default colors.
 
-See the full color reference with swatches: [user-types-colors.html](user-types-colors.html) ([open rendered](https://htmlpreview.github.io/?https://github.com/arteny/oceanic-theme/blob/main/user-types-colors.html)).
+### Explicit User Types color
+
+| | | |
+| :--- | :--- | :--- |
+| <img width="52" height="52" alt="#B5DF9F" src="https://placehold.co/52x52/B5DF9F/B5DF9F.png"> | **Classes / class name**<br>`#B5DF9F` · RGB 181, 223, 159 | Current color after the latest theme change. |
+
+### Other explicitly set C# classification colors
+
+| | | |
+| :--- | :--- | :--- |
+| <img width="52" height="52" alt="#A2C2FB" src="https://placehold.co/52x52/A2C2FB/A2C2FB.png"> | **Identifier · property name · enum member name**<br>`#A2C2FB` · RGB 162, 194, 251 | Neighboring classifications; these are not separate User Types overrides. |
+| <img width="52" height="52" alt="#CC9966" src="https://placehold.co/52x52/CC9966/CC9966.png"> | **method name**<br>`#CC9966` · RGB 204, 153, 102 | Color of method names in the current palette. |
+
+> **Interfaces, structs, enums, delegates and type parameters:** no separate colors are found in the theme; the Visual Studio default colors apply.
 
 Source: the actual `Oceanic.pkgdef` from the `main` branch.
