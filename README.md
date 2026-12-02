@@ -10,25 +10,8 @@ To build the VSIX, use Visual Studio with the Visual Studio SDK/Extensibility to
 
 ## User Types and related code colors
 
-Among the **User Types** classification, only the color for **Classes** is explicitly defined in the theme (`Oceanic.pkgdef`). The other User Types are not overridden and use the Visual Studio default colors.
+Among the **User Types** classification, only the color for **Classes** (`#B5DF9F`) is explicitly set in the theme; the other User Types (interfaces, structs, enums, delegates, type parameters) use the Visual Studio default colors. Neighboring C# classification colors: Identifier / property name / enum member name — `#A2C2FB`, method name — `#CC9966`.
 
-### Explicit User Types color
-
-| Classification | Color | Hex | RGB |
-| --- | --- | --- | --- |
-| Classes (class name) | <img width="16" height="16" alt="#B5DF9F" src="https://placehold.co/16x16/B5DF9F/B5DF9F.png"> | `#B5DF9F` | 181, 223, 159 |
-
-### Other explicitly set C# classification colors
-
-These are neighboring classifications, not separate User Types overrides:
-
-| Classification | Color | Hex | RGB |
-| --- | --- | --- | --- |
-| Identifier | <img width="16" height="16" alt="#A2C2FB" src="https://placehold.co/16x16/A2C2FB/A2C2FB.png"> | `#A2C2FB` | 162, 194, 251 |
-| Property name | <img width="16" height="16" alt="#A2C2FB" src="https://placehold.co/16x16/A2C2FB/A2C2FB.png"> | `#A2C2FB` | 162, 194, 251 |
-| Enum member name | <img width="16" height="16" alt="#A2C2FB" src="https://placehold.co/16x16/A2C2FB/A2C2FB.png"> | `#A2C2FB` | 162, 194, 251 |
-| Method name | <img width="16" height="16" alt="#CC9966" src="https://placehold.co/16x16/CC9966/CC9966.png"> | `#CC9966` | 204, 153, 102 |
-
-> **Interfaces, structs, enums, delegates and type parameters:** no separate colors are found in the theme; they use the Visual Studio default colors.
+See the full color reference with swatches: [user-types-colors.html](user-types-colors.html) ([open rendered](https://htmlpreview.github.io/?https://github.com/arteny/oceanic-theme/blob/main/user-types-colors.html)).
 
 Source: the actual `Oceanic.pkgdef` from the `main` branch.
